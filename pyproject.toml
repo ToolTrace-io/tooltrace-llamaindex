@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "LlamaIndex integration for ToolTrace web intelligence API"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "ToolTrace", email = "info@tooltrace.io" }]
 keywords = ["tooltrace", "llamaindex", "llama-index", "web-scraping", "rag", "reader"]
 classifiers = [
@@ -22,7 +22,7 @@ dependencies = ["tooltrace>=0.1.0", "llama-index-core>=0.11.0"]
 [project.urls]
 Homepage = "https://tooltrace.io"
 Documentation = "https://tooltrace.io/docs"
-Repository = "https://github.com/tooltrace/tooltrace-llamaindex"
+Repository = "https://github.com/ToolTrace-io/tooltrace-llamaindex"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/tooltrace_llamaindex"]
